@@ -2,7 +2,7 @@
     {
         "status": "success",
         "unit_name": "Caanok Var",
-        "points": 100,
+        "points": 110,
         "unit_type": "model",
         "toughness": "6",
         "movement": "5",
@@ -20,7 +20,7 @@
             "composition_options": [
                 {
                     "model_count": 1,
-                    "points": 100,
+                    "points": 110,
                     "source": "fallback"
                 }
             ],
@@ -62,7 +62,7 @@
         ],
         "melee_weapons": [
             {
-                "name": "Axiom - Strike",
+                "name": "Axiom",
                 "range": "",
                 "weapon_types": "Melee Weapons",
                 "ballistic_skill": 2,
@@ -81,7 +81,7 @@
     {
         "status": "success",
         "unit_name": "Iron Father Feirros",
-        "points": 85,
+        "points": 105,
         "unit_type": "model",
         "toughness": "6",
         "movement": "5",
@@ -99,7 +99,7 @@
             "composition_options": [
                 {
                     "model_count": 1,
-                    "points": 85,
+                    "points": 105,
                     "source": "fallback"
                 }
             ],
@@ -130,10 +130,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "pistol": true,
+                    "attacksMultiplier": 0
                 }
             },
             {

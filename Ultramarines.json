@@ -131,10 +131,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "pistol": true,
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -231,6 +232,7 @@
                 "attacksMultiplier": 1,
                 "damage": "2",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 1
                 }
             }
@@ -244,11 +246,11 @@
                 "strength": 5,
                 "armour_penetration": 2,
                 "armor_penetration": 2,
-                "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacks": "7",
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -259,7 +261,7 @@
                 "strength": 6,
                 "armour_penetration": 3,
                 "armor_penetration": 3,
-                "attacks": "4",
+                "attacks": "5",
                 "attacksMultiplier": 1,
                 "damage": "3",
                 "parsed_weapon_types": {
@@ -277,13 +279,13 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "9",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "sustainedHits": true,
                     "sustainedHitsOn6s": true,
                     "sustainedHits1": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -339,10 +341,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "pistol": true,
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -420,6 +423,7 @@
             "Character",
             "Epic Hero",
             "Explosives",
+            "Imperium",
             "Infantry",
             "Space Marines",
             "Support",
@@ -439,6 +443,7 @@
                 "attacksMultiplier": 1,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 1
                 }
             }
@@ -468,10 +473,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -533,6 +538,7 @@
                 "attacksMultiplier": 1,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 1
                 }
             }
@@ -561,7 +567,7 @@
     {
         "status": "success",
         "unit_name": "Marneus Calgar",
-        "points": 180,
+        "points": 200,
         "unit_type": "model",
         "toughness": "6",
         "movement": "6",
@@ -570,16 +576,16 @@
         "oc": "1",
         "armour_save": "2",
         "invunerable_save": "4",
-        "modelCount": 3,
+        "modelCount": 1,
         "unit_composition": {
-            "count": 3,
-            "default_model_count": 3,
-            "min_model_count": 3,
-            "max_model_count": 3,
+            "count": 1,
+            "default_model_count": 1,
+            "min_model_count": 1,
+            "max_model_count": 1,
             "composition_options": [
                 {
-                    "model_count": 3,
-                    "points": 180,
+                    "model_count": 1,
+                    "points": 200,
                     "source": "fallback"
                 }
             ],
@@ -612,6 +618,7 @@
                 "attacksMultiplier": 1,
                 "damage": "2",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "twinLinked": true,
                     "attacksMultiplier": 1
                 }
@@ -643,11 +650,11 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+3",
                 "parsed_weapon_types": {
                     "twinLinked": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -655,7 +662,7 @@
     {
         "status": "success",
         "unit_name": "Roboute Guilliman",
-        "points": 415,
+        "points": 430,
         "unit_type": "model",
         "toughness": "10",
         "movement": "8",
@@ -673,7 +680,7 @@
             "composition_options": [
                 {
                     "model_count": 1,
-                    "points": 415,
+                    "points": 430,
                     "source": "fallback"
                 }
             ],
@@ -806,10 +813,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "pistol": true,
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -899,11 +907,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "2",
-                "attacksMultiplier": 2,
+                "attacksMultiplier": 3,
                 "damage": "2",
                 "parsed_weapon_types": {
                     "rapidFire": 1,
-                    "attacksMultiplier": 2
+                    "attacksMultiplier": 3
                 }
             }
         ],
@@ -917,11 +925,11 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
                     "twinLinked": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -933,10 +941,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -948,10 +956,10 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "5",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 3,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 3
                 }
             },
             {
@@ -963,10 +971,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -974,7 +982,7 @@
     {
         "status": "success",
         "unit_name": "Wardens of Ultramar",
-        "points": 115,
+        "points": 135,
         "unit_type": "unit",
         "toughness": "5",
         "movement": "6",
@@ -992,7 +1000,7 @@
             "composition_options": [
                 {
                     "model_count": 6,
-                    "points": 115,
+                    "points": 135,
                     "source": "fallback"
                 }
             ],
@@ -1025,6 +1033,7 @@
                 "attacksMultiplier": 3,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 3
                 }
             },
@@ -1070,11 +1079,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "rapidFire": 1,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1089,6 +1098,7 @@
                 "attacksMultiplier": 1,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 1
                 }
             }

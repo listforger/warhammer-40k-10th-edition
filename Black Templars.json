@@ -2,7 +2,7 @@
     {
         "status": "success",
         "unit_name": "Castellan",
-        "points": 75,
+        "points": 65,
         "unit_type": "model",
         "toughness": "5",
         "movement": "6",
@@ -20,7 +20,7 @@
             "composition_options": [
                 {
                     "model_count": 1,
-                    "points": 75,
+                    "points": 65,
                     "source": "fallback"
                 }
             ],
@@ -71,12 +71,12 @@
                 "armour_penetration": 0,
                 "armor_penetration": 0,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "blast": true,
                     "autoHit": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -88,10 +88,10 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -103,31 +103,31 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "pistol": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ],
         "melee_weapons": [
             {
-                "name": "Astartes Chainsword",
+                "name": "Chainsword",
                 "range": "",
                 "weapon_types": "Melee Weapons",
                 "ballistic_skill": 2,
-                "strength": 4,
+                "strength": 5,
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "7",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "sustainedHits": true,
                     "sustainedHitsOn6s": true,
                     "sustainedHits1": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -139,10 +139,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -171,10 +171,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -182,7 +182,7 @@
     {
         "status": "success",
         "unit_name": "Chaplain Grimaldus",
-        "points": 120,
+        "points": 110,
         "unit_type": "unit",
         "toughness": "5",
         "movement": "6",
@@ -200,7 +200,7 @@
             "composition_options": [
                 {
                     "model_count": 4,
-                    "points": 120,
+                    "points": 110,
                     "source": "fallback"
                 }
             ],
@@ -238,6 +238,7 @@
                 "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 0
                 }
             },
@@ -283,10 +284,10 @@
                 "armour_penetration": 0,
                 "armor_penetration": 0,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 3,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 3
                 }
             }
         ]
@@ -346,6 +347,7 @@
                 "attacksMultiplier": 1,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 1
                 }
             }
@@ -360,10 +362,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -392,10 +394,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -500,10 +502,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 5,
+                "attacksMultiplier": 4,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 5
+                    "pistol": true,
+                    "attacksMultiplier": 4
                 }
             },
             {
@@ -515,11 +518,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 5,
                 "damage": "2",
                 "parsed_weapon_types": {
                     "rapidFire": 1,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 5
                 }
             },
             {
@@ -531,11 +534,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "rapidFire": 1,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -547,11 +550,12 @@
                 "armour_penetration": 0,
                 "armor_penetration": 0,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "autoHit": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -563,10 +567,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 2,
+                "attacksMultiplier": 1,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 2
+                    "pistol": true,
+                    "attacksMultiplier": 1
                 }
             },
             {
@@ -578,12 +583,12 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "blast": true,
                     "autoHit": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -595,11 +600,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "blast": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ],
@@ -613,10 +618,10 @@
                 "armour_penetration": 0,
                 "armor_penetration": 0,
                 "attacks": "3",
-                "attacksMultiplier": 2,
+                "attacksMultiplier": 5,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 2
+                    "attacksMultiplier": 5
                 }
             },
             {
@@ -628,10 +633,10 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -643,10 +648,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -658,13 +663,13 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "4",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "sustainedHits": true,
                     "sustainedHitsOn6s": true,
                     "sustainedHits1": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -693,13 +698,13 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "4",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 4,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "sustainedHits": true,
                     "sustainedHitsOn6s": true,
                     "sustainedHits1": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 4
                 }
             },
             {
@@ -711,10 +716,10 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -726,10 +731,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -788,6 +793,7 @@
                 "attacksMultiplier": 1,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 1
                 }
             }
@@ -822,10 +828,10 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "10",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -837,10 +843,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -852,10 +858,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -913,6 +919,7 @@
                 "attacksMultiplier": 1,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 1
                 }
             }
@@ -947,10 +954,10 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "10",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -962,10 +969,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -977,10 +984,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -1040,6 +1047,7 @@
                 "attacksMultiplier": 1,
                 "damage": "2",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 1
                 }
             },
@@ -1052,11 +1060,12 @@
                 "armour_penetration": 0,
                 "armor_penetration": 0,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "autoHit": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ],
@@ -1085,10 +1094,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1100,12 +1109,12 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
                     "lethalHits": true,
                     "lethalHitsOn6s": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1117,10 +1126,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -1186,8 +1195,8 @@
                 "weapon_types": "Ranged Weapons",
                 "ballistic_skill": 3,
                 "strength": 14,
-                "armour_penetration": 4,
-                "armor_penetration": 4,
+                "armour_penetration": 3,
+                "armor_penetration": 3,
                 "attacks": "2",
                 "attacksMultiplier": 1,
                 "damage": "D6+3",
@@ -1204,12 +1213,12 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+2",
                 "parsed_weapon_types": {
                     "melta": true,
                     "melta3": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ],
@@ -1238,10 +1247,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1253,10 +1262,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -1325,12 +1334,12 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+2",
                 "parsed_weapon_types": {
                     "melta": true,
                     "melta3": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1380,10 +1389,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1395,10 +1404,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -1517,10 +1526,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1532,10 +1541,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -1543,7 +1552,7 @@
     {
         "status": "success",
         "unit_name": "High Marshal Helbrecht",
-        "points": 125,
+        "points": 115,
         "unit_type": "model",
         "toughness": "5",
         "movement": "6",
@@ -1561,7 +1570,7 @@
             "composition_options": [
                 {
                     "model_count": 1,
-                    "points": 125,
+                    "points": 115,
                     "source": "fallback"
                 }
             ],
@@ -1614,10 +1623,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1640,7 +1649,7 @@
     {
         "status": "success",
         "unit_name": "Impulsor",
-        "points": 70,
+        "points": 90,
         "unit_type": "model",
         "toughness": "9",
         "movement": "12",
@@ -1658,7 +1667,7 @@
             "composition_options": [
                 {
                     "model_count": 1,
-                    "points": 70,
+                    "points": 90,
                     "source": "fallback"
                 }
             ],
@@ -1686,11 +1695,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "4",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "blast": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1702,13 +1711,13 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
                     "anti": true,
                     "antiTypeFly": true,
                     "anti2": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1720,10 +1729,10 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1735,12 +1744,12 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "blast": true,
                     "blast2": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1752,11 +1761,11 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "rapidFire": 3,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1768,12 +1777,12 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+2",
                 "parsed_weapon_types": {
                     "melta": true,
                     "melta3": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1818,10 +1827,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1833,10 +1842,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -1896,12 +1905,12 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+2",
                 "parsed_weapon_types": {
                     "melta": true,
                     "melta2": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1913,12 +1922,12 @@
                 "armour_penetration": 0,
                 "armor_penetration": 0,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "blast": true,
                     "autoHit": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1930,10 +1939,10 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -1979,10 +1988,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2011,10 +2020,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -2022,7 +2031,7 @@
     {
         "status": "success",
         "unit_name": "Repulsor",
-        "points": 190,
+        "points": 200,
         "unit_type": "model",
         "toughness": "12",
         "movement": "10",
@@ -2040,7 +2049,7 @@
             "composition_options": [
                 {
                     "model_count": 1,
-                    "points": 190,
+                    "points": 200,
                     "source": "fallback"
                 }
             ],
@@ -2120,10 +2129,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2135,12 +2144,12 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+2",
                 "parsed_weapon_types": {
                     "melta": true,
                     "melta3": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2172,11 +2181,11 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+3",
                 "parsed_weapon_types": {
                     "twinLinked": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ],
@@ -2205,10 +2214,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2220,10 +2229,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -2231,7 +2240,7 @@
     {
         "status": "success",
         "unit_name": "Repulsor Executioner",
-        "points": 265,
+        "points": 270,
         "unit_type": "model",
         "toughness": "12",
         "movement": "10",
@@ -2249,7 +2258,7 @@
             "composition_options": [
                 {
                     "model_count": 1,
-                    "points": 265,
+                    "points": 270,
                     "source": "fallback"
                 }
             ],
@@ -2347,11 +2356,11 @@
                 "armour_penetration": 4,
                 "armor_penetration": 4,
                 "attacks": "D3+3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
                     "blast": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2363,12 +2372,12 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "2",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "D3+2",
                 "parsed_weapon_types": {
                     "melta": true,
                     "melta3": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2417,10 +2426,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2432,10 +2441,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
@@ -2443,7 +2452,7 @@
     {
         "status": "success",
         "unit_name": "Sword Brethren Squad",
-        "points": 115,
+        "points": 105,
         "unit_type": "unit",
         "toughness": "5",
         "movement": "6",
@@ -2461,37 +2470,37 @@
             "composition_options": [
                 {
                     "model_count": 4,
-                    "points": 115,
+                    "points": 105,
                     "source": "xml"
                 },
                 {
                     "model_count": 5,
-                    "points": 140,
+                    "points": 130,
                     "source": "xml"
                 },
                 {
                     "model_count": 6,
-                    "points": 250,
+                    "points": 235,
                     "source": "xml"
                 },
                 {
                     "model_count": 7,
-                    "points": 250,
+                    "points": 235,
                     "source": "xml"
                 },
                 {
                     "model_count": 8,
-                    "points": 250,
+                    "points": 235,
                     "source": "xml"
                 },
                 {
                     "model_count": 9,
-                    "points": 250,
+                    "points": 235,
                     "source": "xml"
                 },
                 {
                     "model_count": 10,
-                    "points": 275,
+                    "points": 260,
                     "source": "xml"
                 }
             ],
@@ -2519,11 +2528,12 @@
                 "armour_penetration": 0,
                 "armor_penetration": 0,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "autoHit": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2535,14 +2545,15 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 4,
                 "damage": "1",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "pistol": true,
+                    "attacksMultiplier": 4
                 }
             },
             {
-                "name": "Plasma pistol - standard",
+                "name": "Plasma pistol (Standard)",
                 "range": "12",
                 "weapon_types": "Ranged Weapons",
                 "ballistic_skill": 3,
@@ -2553,11 +2564,12 @@
                 "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
+                    "pistol": true,
                     "attacksMultiplier": 0
                 }
             },
             {
-                "name": "Plasma pistol - supercharge",
+                "name": "Plasma pistol (Supercharge)",
                 "range": "12",
                 "weapon_types": "Ranged Weapons",
                 "ballistic_skill": 3,
@@ -2565,10 +2577,11 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "1",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "pistol": true,
+                    "attacksMultiplier": 0
                 }
             }
         ],
@@ -2582,13 +2595,13 @@
                 "armour_penetration": 1,
                 "armor_penetration": 1,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 4,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "sustainedHits": true,
                     "sustainedHitsOn6s": true,
                     "sustainedHits1": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 4
                 }
             },
             {
@@ -2600,10 +2613,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2615,12 +2628,12 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
                     "lethalHits": true,
                     "lethalHitsOn6s": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2632,10 +2645,10 @@
                 "armour_penetration": 3,
                 "armor_penetration": 3,
                 "attacks": "6",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "2",
                 "parsed_weapon_types": {
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2647,12 +2660,12 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "3",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "3",
                 "parsed_weapon_types": {
                     "devWounds": true,
                     "devWoundsOn6s": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             },
             {
@@ -2664,11 +2677,11 @@
                 "armour_penetration": 2,
                 "armor_penetration": 2,
                 "attacks": "5",
-                "attacksMultiplier": 1,
+                "attacksMultiplier": 0,
                 "damage": "1",
                 "parsed_weapon_types": {
                     "twinLinked": true,
-                    "attacksMultiplier": 1
+                    "attacksMultiplier": 0
                 }
             }
         ]
