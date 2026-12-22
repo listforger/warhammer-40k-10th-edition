@@ -1,8 +1,8 @@
 {
     "version": {
-        "version": "2.03.00",
-        "date": "2026-12-19",
-        "time": "00:34:46"
+        "version": "2.03.01",
+        "date": "2026-12-22",
+        "time": "10:42:00"
     },
     "factions": {
         "Adepta Sororitas": [
@@ -1979,68 +1979,6 @@
                         "armour_penetration": 0,
                         "armor_penetration": 0,
                         "attacks": "3",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Geminae Superia",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "3",
-                "movement": "12",
-                "wounds": "2",
-                "leadership": "7",
-                "oc": "1",
-                "armour_save": "2",
-                "invunerable_save": "4",
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Adepta Sororitas"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Bolt Pistol",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 4,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Power Weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 4,
-                        "armour_penetration": 2,
-                        "armor_penetration": 2,
-                        "attacks": "4",
                         "attacksMultiplier": 1,
                         "damage": "1",
                         "parsed_weapon_types": {
@@ -5915,9 +5853,9 @@
                 "toughness": "3",
                 "movement": "6",
                 "wounds": "1",
-                "leadership": "7",
+                "leadership": "8",
                 "oc": "2",
-                "armour_save": "3",
+                "armour_save": "4",
                 "invunerable_save": "6",
                 "modelCount": 10,
                 "unit_composition": {
@@ -6357,100 +6295,6 @@
                         "damage": "1",
                         "parsed_weapon_types": {
                             "attacksMultiplier": 5
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Sister Novitiate",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "3",
-                "movement": "6",
-                "wounds": "1",
-                "leadership": "8",
-                "oc": "2",
-                "armour_save": "4",
-                "invunerable_save": "6",
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Adepta Sororitas",
-                    "Infantry"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Novitiate autogun",
-                        "range": "24",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "rapidFire": 1,
-                            "attacksMultiplier": 1
-                        }
-                    },
-                    {
-                        "name": "Novitiate autopistol",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Close combat weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    },
-                    {
-                        "name": "Novitiate melee weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 4,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "2",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
                         }
                     }
                 ]
@@ -18716,52 +18560,6 @@
             },
             {
                 "status": "success",
-                "unit_name": "Cyber-mastiff",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "2",
-                "movement": "6",
-                "wounds": "1",
-                "leadership": "7",
-                "oc": "1",
-                "armour_save": "4",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Agents of the Imperium",
-                    "Infantry"
-                ],
-                "ranged_weapons": [],
-                "melee_weapons": [
-                    {
-                        "name": "Mechanical bite",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 4,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "3",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
                 "unit_name": "Deathwatch Agent [Crucible]",
                 "points": 105,
                 "unit_type": "model",
@@ -30986,69 +30784,6 @@
             },
             {
                 "status": "success",
-                "unit_name": "Jungle Fighter",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "3",
-                "movement": "6",
-                "wounds": "1",
-                "leadership": "7",
-                "oc": "2",
-                "armour_save": "5",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Astra Militarum",
-                    "Infantry"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Lasgun",
-                        "range": "24",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "rapidFire": 1,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Close combat weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
                 "unit_name": "Kasrkin",
                 "points": 105,
                 "unit_type": "unit",
@@ -31903,11 +31638,11 @@
                 "points": 70,
                 "unit_type": "unit",
                 "toughness": "3",
-                "movement": "6",
-                "wounds": "1",
+                "movement": "4",
+                "wounds": "2",
                 "leadership": "7",
                 "oc": "1",
-                "armour_save": "5",
+                "armour_save": "4",
                 "invunerable_save": null,
                 "modelCount": 4,
                 "unit_composition": {
@@ -36463,241 +36198,6 @@
                         "armour_penetration": 0,
                         "armor_penetration": 0,
                         "attacks": "6",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Shock Trooper",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "3",
-                "movement": "6",
-                "wounds": "1",
-                "leadership": "7",
-                "oc": "2",
-                "armour_save": "5",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Astra Militarum",
-                    "Infantry"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Lasgun",
-                        "range": "24",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "rapidFire": 1,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Close combat weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Shock Trooper Sergeant",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "3",
-                "movement": "6",
-                "wounds": "1",
-                "leadership": "7",
-                "oc": "2",
-                "armour_save": "5",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Astra Militarum",
-                    "Infantry"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Bolt Pistol",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 4,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 0,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 0
-                        }
-                    },
-                    {
-                        "name": "Laspistol",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    },
-                    {
-                        "name": "Sergeant's autogun",
-                        "range": "24",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "2",
-                        "attacksMultiplier": 0,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 0
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Chainsword",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "3",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    },
-                    {
-                        "name": "Close combat weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 0,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 0
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Shock Trooper w\/ Vox Caster",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "3",
-                "movement": "6",
-                "wounds": "1",
-                "leadership": "7",
-                "oc": "2",
-                "armour_save": "5",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Astra Militarum",
-                    "Infantry"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Lasgun",
-                        "range": "24",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "rapidFire": 1,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Close combat weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
                         "attacksMultiplier": 1,
                         "damage": "1",
                         "parsed_weapon_types": {
@@ -47882,8 +47382,8 @@
                 "toughness": "3",
                 "movement": "6",
                 "wounds": "1",
-                "leadership": "8",
-                "oc": "1",
+                "leadership": "7",
+                "oc": "2",
                 "armour_save": "7",
                 "invunerable_save": "4",
                 "modelCount": 10,
@@ -52968,7 +52468,7 @@
                 "unit_type": "unit",
                 "toughness": "4",
                 "movement": "6",
-                "wounds": "3",
+                "wounds": "1",
                 "leadership": "7",
                 "oc": "1",
                 "armour_save": "6",
@@ -68556,9 +68056,9 @@
                 "unit_type": "unit",
                 "toughness": "3",
                 "movement": "7",
-                "wounds": "2",
+                "wounds": "1",
                 "leadership": "7",
-                "oc": "0",
+                "oc": "2",
                 "armour_save": "4",
                 "invunerable_save": "5",
                 "modelCount": 11,
@@ -96102,12 +95602,12 @@
                 "unit_name": "Ripper Swarms (Parasite of Mortrex)",
                 "points": null,
                 "unit_type": "unit",
-                "toughness": null,
-                "movement": null,
-                "wounds": null,
-                "leadership": null,
-                "oc": null,
-                "armour_save": null,
+                "toughness": "2",
+                "movement": "6",
+                "wounds": "4",
+                "leadership": "8",
+                "oc": "0",
+                "armour_save": "6",
                 "invunerable_save": null,
                 "modelCount": 1,
                 "unit_composition": {
@@ -117766,7 +117266,7 @@
                 "unit_type": "unit",
                 "toughness": "5",
                 "movement": "6",
-                "wounds": "3",
+                "wounds": "1",
                 "leadership": "7",
                 "oc": "2",
                 "armour_save": "5",
@@ -119330,7 +118830,7 @@
                 "unit_type": "unit",
                 "toughness": "5",
                 "movement": "6",
-                "wounds": "3",
+                "wounds": "1",
                 "leadership": "7",
                 "oc": "2",
                 "armour_save": "5",
@@ -122332,7 +121832,7 @@
                 "unit_type": "unit",
                 "toughness": "5",
                 "movement": "6",
-                "wounds": "3",
+                "wounds": "1",
                 "leadership": "7",
                 "oc": "1",
                 "armour_save": "5",
@@ -124022,7 +123522,7 @@
                 "unit_type": "unit",
                 "toughness": "6",
                 "movement": "10",
-                "wounds": "4",
+                "wounds": "3",
                 "leadership": "7",
                 "oc": "2",
                 "armour_save": "4",
@@ -124437,7 +123937,7 @@
                 "unit_type": "unit",
                 "toughness": "5",
                 "movement": "6",
-                "wounds": "3",
+                "wounds": "2",
                 "leadership": "7",
                 "oc": "1",
                 "armour_save": "4",
@@ -125347,7 +124847,7 @@
                 "unit_type": "unit",
                 "toughness": "6",
                 "movement": "12",
-                "wounds": "4",
+                "wounds": "3",
                 "leadership": "7",
                 "oc": "2",
                 "armour_save": "4",
@@ -142781,7 +142281,7 @@
                 "unit_type": "unit",
                 "toughness": "6",
                 "movement": "5",
-                "wounds": "4",
+                "wounds": "3",
                 "leadership": "6",
                 "oc": "1",
                 "armour_save": "2",
@@ -144813,55 +144313,6 @@
             },
             {
                 "status": "success",
-                "unit_name": "Hunting Wolves",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "4",
-                "movement": "10",
-                "wounds": "1",
-                "leadership": "8",
-                "oc": "0",
-                "armour_save": "6",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Beast",
-                    "Hunting Wolves",
-                    "Imperium",
-                    "Space Marines",
-                    "Space Wolves"
-                ],
-                "ranged_weapons": [],
-                "melee_weapons": [
-                    {
-                        "name": "Teeth and Claws",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 4,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "3",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
                 "unit_name": "Iron Priest",
                 "points": 60,
                 "unit_type": "model",
@@ -146021,77 +145472,9 @@
             },
             {
                 "status": "success",
-                "unit_name": "Wolf Guard Headtaker w\/ paired weapons",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "5",
-                "movement": "7",
-                "wounds": "3",
-                "leadership": "6",
-                "oc": "1",
-                "armour_save": "3",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Headtakers",
-                    "Imperium",
-                    "Infantry",
-                    "Space Marines",
-                    "Space Wolves",
-                    "Tacticus",
-                    "Wolf Guard"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Heavy Bolt Pistol",
-                        "range": "18",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 1,
-                        "armor_penetration": 1,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Paired Master-crafted Power Weapons",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 2,
-                        "armor_penetration": 2,
-                        "attacks": "6",
-                        "attacksMultiplier": 1,
-                        "damage": "2",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Wolf Guard Headtaker w\/ Storm Shield",
-                "points": null,
-                "unit_type": "model",
+                "unit_name": "Wolf Guard Headtakers",
+                "points": 85,
+                "unit_type": "unit",
                 "toughness": "5",
                 "movement": "7",
                 "wounds": "3",
@@ -146099,74 +145482,6 @@
                 "oc": "1",
                 "armour_save": "3",
                 "invunerable_save": "4",
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Headtakers",
-                    "Imperium",
-                    "Infantry",
-                    "Space Marines",
-                    "Space Wolves",
-                    "Tacticus",
-                    "Wolf Guard"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Heavy Bolt Pistol",
-                        "range": "18",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 1,
-                        "armor_penetration": 1,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Master-crafted Power Weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 2,
-                        "armor_penetration": 2,
-                        "attacks": "4",
-                        "attacksMultiplier": 1,
-                        "damage": "2",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Wolf Guard Headtakers",
-                "points": 85,
-                "unit_type": "unit",
-                "toughness": "4",
-                "movement": "10",
-                "wounds": "1",
-                "leadership": "8",
-                "oc": "0",
-                "armour_save": "6",
-                "invunerable_save": null,
                 "modelCount": 3,
                 "unit_composition": {
                     "count": 3,
@@ -146604,412 +145919,15 @@
             },
             {
                 "status": "success",
-                "unit_name": "Wolf Scout",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "4",
-                "movement": "8",
-                "wounds": "2",
-                "leadership": "6",
-                "oc": "1",
-                "armour_save": "3",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Space Marines",
-                    "Space Wolves"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Plasma pistol (Standard)",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 7,
-                        "armour_penetration": 2,
-                        "armor_penetration": 2,
-                        "attacks": "1",
-                        "attacksMultiplier": 0,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 0
-                        }
-                    },
-                    {
-                        "name": "Plasma pistol (Supercharge)",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 8,
-                        "armour_penetration": 3,
-                        "armor_penetration": 3,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "2",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Combat Knife",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 1,
-                        "armor_penetration": 1,
-                        "attacks": "4",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Wolf Scout Pack Leader",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "4",
-                "movement": "8",
-                "wounds": "2",
-                "leadership": "6",
-                "oc": "1",
-                "armour_save": "3",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Space Marines",
-                    "Space Wolves"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Plasma pistol (Standard)",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 7,
-                        "armour_penetration": 2,
-                        "armor_penetration": 2,
-                        "attacks": "1",
-                        "attacksMultiplier": 0,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 0
-                        }
-                    },
-                    {
-                        "name": "Plasma pistol (Supercharge)",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 8,
-                        "armour_penetration": 3,
-                        "armor_penetration": 3,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "2",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Power weapon",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 2,
-                        "armor_penetration": 2,
-                        "attacks": "4",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Wolf Scout w\/ haywire mine",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "4",
-                "movement": "8",
-                "wounds": "2",
-                "leadership": "6",
-                "oc": "1",
-                "armour_save": "3",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Space Marines",
-                    "Space Wolves"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Plasma pistol (Standard)",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 7,
-                        "armour_penetration": 2,
-                        "armor_penetration": 2,
-                        "attacks": "1",
-                        "attacksMultiplier": 0,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 0
-                        }
-                    },
-                    {
-                        "name": "Plasma pistol (Supercharge)",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 8,
-                        "armour_penetration": 3,
-                        "armor_penetration": 3,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "2",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Combat Knife",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 1,
-                        "armor_penetration": 1,
-                        "attacks": "4",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Wolf Scout w\/ plasma gun",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "4",
-                "movement": "8",
-                "wounds": "2",
-                "leadership": "6",
-                "oc": "1",
-                "armour_save": "3",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Space Marines",
-                    "Space Wolves"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Plasma gun - standard",
-                        "range": "24",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 7,
-                        "armour_penetration": 2,
-                        "armor_penetration": 2,
-                        "attacks": "1",
-                        "attacksMultiplier": 0,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "rapidFire": 1,
-                            "attacksMultiplier": 0
-                        }
-                    },
-                    {
-                        "name": "Plasma gun - supercharge",
-                        "range": "24",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 8,
-                        "armour_penetration": 3,
-                        "armor_penetration": 3,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "2",
-                        "parsed_weapon_types": {
-                            "rapidFire": 1,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Combat Knife",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 1,
-                        "armor_penetration": 1,
-                        "attacks": "4",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Wolf Scout w\/ runic stave and Thunde...",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "4",
-                "movement": "8",
-                "wounds": "2",
-                "leadership": "6",
-                "oc": "1",
-                "armour_save": "3",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Space Marines",
-                    "Space Wolves"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Bolt Pistol",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 1,
-                        "armor_penetration": 1,
-                        "attacks": "1",
-                        "attacksMultiplier": 0,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 0
-                        }
-                    },
-                    {
-                        "name": "Thunderclap",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 5,
-                        "armour_penetration": 1,
-                        "armor_penetration": 1,
-                        "attacks": "2",
-                        "attacksMultiplier": 1,
-                        "damage": "2",
-                        "parsed_weapon_types": {
-                            "blast": true,
-                            "psychic": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Runic Stave",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 3,
-                        "strength": 6,
-                        "armour_penetration": 1,
-                        "armor_penetration": 1,
-                        "attacks": "3",
-                        "attacksMultiplier": 1,
-                        "damage": "2",
-                        "parsed_weapon_types": {
-                            "psychic": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
                 "unit_name": "Wolf Scouts",
                 "points": 95,
                 "unit_type": "unit",
                 "toughness": "4",
-                "movement": "10",
-                "wounds": "1",
-                "leadership": "8",
-                "oc": "0",
-                "armour_save": "6",
+                "movement": "8",
+                "wounds": "2",
+                "leadership": "6",
+                "oc": "1",
+                "armour_save": "3",
                 "invunerable_save": null,
                 "modelCount": 6,
                 "unit_composition": {
@@ -159463,7 +158381,7 @@
                 "toughness": "3",
                 "movement": "6",
                 "wounds": "1",
-                "leadership": "8",
+                "leadership": "7",
                 "oc": "1",
                 "armour_save": "7",
                 "invunerable_save": "4",
@@ -159750,8 +158668,8 @@
                 "unit_type": "unit",
                 "toughness": "6",
                 "movement": "5",
-                "wounds": "4",
-                "leadership": "6",
+                "wounds": "3",
+                "leadership": "7",
                 "oc": "1",
                 "armour_save": "2",
                 "invunerable_save": "4",
@@ -166714,12 +165632,12 @@
                 "unit_name": "Ripper Swarms",
                 "points": 30,
                 "unit_type": "unit",
-                "toughness": null,
-                "movement": null,
-                "wounds": null,
-                "leadership": null,
-                "oc": null,
-                "armour_save": null,
+                "toughness": "2",
+                "movement": "6",
+                "wounds": "4",
+                "leadership": "8",
+                "oc": "0",
+                "armour_save": "6",
                 "invunerable_save": null,
                 "modelCount": 1,
                 "unit_composition": {
@@ -166799,12 +165717,12 @@
                 "unit_name": "Ripper Swarms (Parasite of Mortrex)",
                 "points": null,
                 "unit_type": "unit",
-                "toughness": null,
-                "movement": null,
-                "wounds": null,
-                "leadership": null,
-                "oc": null,
-                "armour_save": null,
+                "toughness": "2",
+                "movement": "6",
+                "wounds": "4",
+                "leadership": "8",
+                "oc": "0",
+                "armour_save": "6",
                 "invunerable_save": null,
                 "modelCount": 1,
                 "unit_composition": {
@@ -169688,12 +168606,12 @@
                 "unit_name": "Wardens of Ultramar",
                 "points": 135,
                 "unit_type": "unit",
-                "toughness": "5",
+                "toughness": "3",
                 "movement": "6",
-                "wounds": "4",
+                "wounds": "3",
                 "leadership": "6",
-                "oc": "2",
-                "armour_save": "3",
+                "oc": "1",
+                "armour_save": "4",
                 "invunerable_save": "4",
                 "modelCount": 6,
                 "unit_composition": {
@@ -173724,69 +172642,6 @@
                             "anti2": true,
                             "devWounds": true,
                             "devWoundsOn6s": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ]
-            },
-            {
-                "status": "success",
-                "unit_name": "Jakhal",
-                "points": null,
-                "unit_type": "model",
-                "toughness": "4",
-                "movement": "7",
-                "wounds": "1",
-                "leadership": "7",
-                "oc": "1",
-                "armour_save": "6",
-                "invunerable_save": null,
-                "modelCount": 1,
-                "unit_composition": {
-                    "count": 1,
-                    "default_model_count": 1,
-                    "min_model_count": 1,
-                    "max_model_count": 1,
-                    "composition_options": [],
-                    "source": "fallback"
-                },
-                "global_modifiers": null,
-                "defenderGlobalModifiers": null,
-                "tags": [
-                    "Infantry",
-                    "World Eaters"
-                ],
-                "ranged_weapons": [
-                    {
-                        "name": "Autopistol",
-                        "range": "12",
-                        "weapon_types": "Ranged Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "1",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
-                            "pistol": true,
-                            "attacksMultiplier": 1
-                        }
-                    }
-                ],
-                "melee_weapons": [
-                    {
-                        "name": "Chainblades",
-                        "range": "",
-                        "weapon_types": "Melee Weapons",
-                        "ballistic_skill": 4,
-                        "strength": 3,
-                        "armour_penetration": 0,
-                        "armor_penetration": 0,
-                        "attacks": "3",
-                        "attacksMultiplier": 1,
-                        "damage": "1",
-                        "parsed_weapon_types": {
                             "attacksMultiplier": 1
                         }
                     }
